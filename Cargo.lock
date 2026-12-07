@@ -2195,7 +2195,7 @@ dependencies = [
 
 [[package]]
 name = "frostmark"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "bitflags 2.13.2",
  "comrak",
@@ -5411,7 +5411,7 @@ dependencies = [
 
 [[package]]
 name = "postilla"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "anywho",
  "arboard",
@@ -8577,7 +8577,7 @@ dependencies = [
 
 [[package]]
 name = "widgets"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "libcosmic",
  "syntect",

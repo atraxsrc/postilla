@@ -107,6 +107,19 @@
   </keywords>
 
   <releases>
+    <release version="0.2.6" date="2026-12-07">
+        <description>
+            <p>Security update with no changes to how Postilla works: dependencies bumped for RustSec advisories</p>
+            <p>Certificate checks for web requests no longer accept distrusted intermediate certificates, and the JSON and URL parsers no longer overflow the stack on deeply nested input</p>
+        </description>
+    </release>
+    <release version="0.2.5" date="2026-10-31">
+        <description>
+            <p>The window title shows an unsaved marker, the unsaved changes dialog can save and then continue, and undoing back to the saved text clears the marker</p>
+            <p>Deleted notes are detected, and deleting or moving a folder follows the open note</p>
+            <p>Help bar tooltips, clearer paste-image and settings error messages, translatable file dialogs, and the themes folder now includes the Ink and Parchment themes</p>
+        </description>
+    </release>
     <release version="0.2.4" date="2026-10-31">
         <description>
             <p>Export as PDF suggests the note name, the Open dialog starts in the vault and the file dialogs no longer crash the app when the portal is unavailable</p>
